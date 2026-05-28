@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploadererocess",
+        "uuid": 25625276,
+        "checksum": "mlxw3k"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
